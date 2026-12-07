@@ -10,12 +10,12 @@ const Index = () => {
   return (
     <div className="min-h-screen bg-background">
       <Header />
-      <section className="border-b border-border bg-secondary/30 px-4 pt-20 pb-3 text-center md:pt-24 md:pb-4">
-        <p className="font-bold text-foreground">
+      <Hero />
+      <section className="border-y border-border bg-secondary/30 px-4 py-8 text-center md:py-10">
+        <p className="mx-auto max-w-5xl text-xl font-bold leading-relaxed text-foreground md:text-2xl">
           Don’t worry about travelling—our experts will come to your place for the fitting once you order from us.
         </p>
       </section>
-      <Hero />
       <WomenToppersCarousel />
       <MenToppersSection />
       <ProductGrid />
