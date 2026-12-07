@@ -17,6 +17,9 @@ const PaymentSection = () => {
             We accept UPI payments for quick and secure transactions. 
             Contact us on WhatsApp to place your order.
           </p>
+          <p className="text-primary font-medium mt-4">
+            Don’t worry about travelling—our experts will come to your place for the fitting once you order from us.
+          </p>
         </div>
 
         {/* Payment Cards */}
