@@ -1,4 +1,4 @@
-import { Menu, X } from "lucide-react";
+import { Menu, Sparkles, X } from "lucide-react";
 import { useState } from "react";
 
 const Header = () => {
@@ -40,9 +40,11 @@ const Header = () => {
           </button>
         </div>
 
-        <div className="border-t border-border bg-primary/10 px-3 py-2 text-center">
-          <p className="animate-pulse text-xs font-semibold text-primary motion-reduce:animate-none md:text-sm">
-            Why worry? Book a free online consultation with us
+        <div className="border-t border-border bg-primary/10 px-4 py-3 text-center">
+          <p className="mx-auto flex max-w-4xl items-center justify-center gap-2 text-base font-bold leading-snug text-primary animate-pulse motion-reduce:animate-none md:text-xl">
+            <Sparkles className="h-5 w-5 shrink-0" aria-hidden="true" />
+            <span>Why worry? Book a free online consultation with us</span>
+            <Sparkles className="hidden h-5 w-5 shrink-0 sm:block" aria-hidden="true" />
           </p>
         </div>
 
