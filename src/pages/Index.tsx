@@ -12,6 +12,9 @@ const Index = () => {
     <div className="min-h-screen bg-background">
       <Header />
       <Hero />
+      <ProductGrid />
+      <WomenToppersCarousel />
+      <MenToppersSection />
       <section className="border-y border-border bg-secondary/30 px-4 py-10 text-center md:py-14">
         <div className="mx-auto flex max-w-5xl flex-col items-center">
           <div className="flex flex-col items-center gap-2 sm:flex-row sm:gap-3">
@@ -28,9 +31,6 @@ const Index = () => {
           </p>
         </div>
       </section>
-      <WomenToppersCarousel />
-      <MenToppersSection />
-      <ProductGrid />
       <PaymentSection />
       <Footer />
     </div>
