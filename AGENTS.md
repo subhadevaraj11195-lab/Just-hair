@@ -1,1 +1,1 @@
-Declare homepage section order in `Index.tsx` so the browsing sequence stays explicit and easy to maintain.
+Keep the homepage section order declared in `Index.tsx` so visitors see the full collection before dedicated topper and home-fitting sections.
