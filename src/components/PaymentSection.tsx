@@ -32,15 +32,6 @@ const PaymentSection = () => {
             <p className="text-muted-foreground text-sm">
               WhatsApp us on +918124859037 for more details and images.
             </p>
-            <a
-              href={`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent("Hi! I'd like to inquire about ordering wigs.")}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-5 inline-flex items-center justify-center gap-3 rounded-lg bg-green-500 px-6 py-3 font-medium text-foreground shadow-soft transition-all duration-300 hover:bg-green-600 hover:shadow-hover"
-            >
-              <MessageCircle size={20} />
-              Chat with Us on WhatsApp
-            </a>
           </div>
 
           {/* Step 2 */}
