@@ -10,7 +10,7 @@ const Header = () => {
         <div className="flex items-center justify-center h-16 md:h-20">
           {/* Logo - Left */}
           <a href="/" className="absolute left-4 flex items-center gap-2">
-            <span className="text-2xl font-serif font-bold text-foreground md:text-4xl">
+            <span className="text-3xl font-serif font-bold text-foreground md:text-5xl">
               Just<span className="text-primary">Hair</span>
             </span>
           </a>
@@ -41,7 +41,7 @@ const Header = () => {
         </div>
 
         <div className="border-t border-border bg-primary/10 px-4 py-3 text-center">
-          <p className="mx-auto flex max-w-4xl items-center justify-center gap-2 text-base font-bold leading-snug text-primary animate-pulse motion-reduce:animate-none md:text-xl">
+          <p className="mx-auto flex max-w-4xl items-center justify-center gap-2 text-base font-bold leading-snug text-foreground animate-pulse motion-reduce:animate-none md:text-xl">
             <Sparkles className="h-5 w-5 shrink-0" aria-hidden="true" />
             <span>Why worry? Book a free online consultation with us</span>
             <Sparkles className="hidden h-5 w-5 shrink-0 sm:block" aria-hidden="true" />
