@@ -1,0 +1,4 @@
+- [ ] Reorder homepage fitting, collection introduction/filters, men’s collection, women’s 11-product collection, and topper carousel.
+- [ ] Make Men and Topper navigation work; retain category filtering for women’s products.
+- [ ] Add About content and connect existing About links.
+- [ ] Verify the page order and navigation in the preview; check diagnostics and commit.
