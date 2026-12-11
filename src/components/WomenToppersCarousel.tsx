@@ -17,7 +17,7 @@ const WomenToppersCarousel = () => {
   const product = womenToppers[current];
 
   return (
-    <section className="py-16 md:py-24 bg-secondary/30">
+    <section id="women-toppers" className="scroll-mt-32 py-16 md:py-24 bg-secondary/30">
       <div className="container mx-auto px-4">
         <div className="text-center mb-10">
           <p className="text-primary font-medium tracking-widest uppercase text-sm mb-3">

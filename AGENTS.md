@@ -1,1 +1,1 @@
-Keep the homepage section order declared in `Index.tsx` so visitors see the full collection before dedicated topper and home-fitting sections.
+Declare the homepage sequence in `Index.tsx`, with separately addressable collection, men’s, women’s, and topper sections so navigation links land on the right products.
