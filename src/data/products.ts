@@ -287,7 +287,7 @@ export const products: WigProduct[] = [
 ];
 
 export const categories = ["All", "Topper", "Crown", "Bangs", "Extension", "Bonding", "Hair Piece"];
-export const genderFilters = ["All", "Women", "Men"];
+export const genderFilters = ["Women", "Men"];
 
 // WhatsApp configuration
 export const WHATSAPP_NUMBER = "918124859037";

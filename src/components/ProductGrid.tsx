@@ -12,7 +12,7 @@ export const CollectionIntroduction = ({
   activeCategory,
   onCategoryChange,
 }: CollectionIntroductionProps) => {
-  const [activeGender, setActiveGender] = useState("All");
+  const [activeGender, setActiveGender] = useState("Women");
 
   const scrollToWomenCollection = () => {
     document.getElementById("women-collection")?.scrollIntoView({
@@ -116,8 +116,7 @@ const ProductGrid = ({ activeCategory }: ProductGridProps) => {
 
   const filteredProducts = gridProducts.filter(p => {
     const categoryMatch = activeCategory === "All" || p.category === activeCategory;
-    const genderMatch = activeGender === "All" || p.gender === activeGender;
-    return categoryMatch && genderMatch;
+    return categoryMatch;
   });
 
   const handleProductClick = (product: WigProduct) => {
