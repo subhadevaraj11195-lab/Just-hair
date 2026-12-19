@@ -36,8 +36,8 @@ const Index = () => {
         onCategoryChange={setActiveCategory}
       />
       <MenToppersSection />
-      <WomenToppersCarousel />
       <ProductGrid activeCategory={activeCategory} />
+      <WomenToppersCarousel />
       <section id="about" className="scroll-mt-32 border-y border-border bg-secondary/30 px-4 py-16 md:py-20">
         <div className="mx-auto max-w-4xl text-center">
           <p className="mb-3 text-sm font-medium uppercase tracking-widest text-primary">About Us</p>

@@ -1,4 +1,4 @@
-- [x] Order homepage as fitting, collection introduction/links, Men’s systems, women’s topper carousel, then the 11-product women’s collection.
+- [x] Order homepage as fitting, collection introduction/links, Men’s systems, the 11-product women’s collection, then the women’s topper carousel.
 - [x] Make Women, Men, Topper, and category navigation work while keeping women’s product filtering.
 - [x] Keep the About content and navigation connected.
 - [x] Verify the section order, product count, navigation, and preview diagnostics; commit the changes.
